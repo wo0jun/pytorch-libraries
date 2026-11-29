@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-11-28T10:20:10.361Z",
+  "updatedAt": "2026-11-29T10:17:52.143Z",
   "repos": {
     "pytorch/pytorch": {
       "repo": "pytorch/pytorch",
-      "stars": 105705,
-      "pushedAt": "2026-11-28T10:12:50Z",
+      "stars": 105732,
+      "pushedAt": "2026-11-29T10:01:32Z",
       "archived": false,
       "htmlUrl": "https://github.com/pytorch/pytorch"
     },
     "pytorch/vision": {
       "repo": "pytorch/vision",
-      "stars": 18036,
-      "pushedAt": "2026-11-27T11:36:04Z",
+      "stars": 18037,
+      "pushedAt": "2026-11-28T11:35:16Z",
       "archived": false,
       "htmlUrl": "https://github.com/pytorch/vision"
     },
     "pytorch/audio": {
       "repo": "pytorch/audio",
       "stars": 2972,
-      "pushedAt": "2026-11-27T11:36:03Z",
+      "pushedAt": "2026-11-28T11:35:12Z",
       "archived": false,
       "htmlUrl": "https://github.com/pytorch/audio"
     },
@@ -31,14 +31,14 @@
     },
     "pytorch/torchtitan": {
       "repo": "pytorch/torchtitan",
-      "stars": 6001,
-      "pushedAt": "2026-11-28T09:26:13Z",
+      "stars": 6003,
+      "pushedAt": "2026-11-29T05:59:03Z",
       "archived": false,
       "htmlUrl": "https://github.com/pytorch/torchtitan"
     },
     "pytorch/ao": {
       "repo": "pytorch/ao",
-      "stars": 3039,
+      "stars": 3040,
       "pushedAt": "2026-11-25T22:02:51Z",
       "archived": false,
       "htmlUrl": "https://github.com/pytorch/ao"
@@ -46,7 +46,7 @@
     "pytorch/FBGEMM": {
       "repo": "pytorch/FBGEMM",
       "stars": 1606,
-      "pushedAt": "2026-11-28T06:39:48Z",
+      "pushedAt": "2026-11-29T09:50:44Z",
       "archived": false,
       "htmlUrl": "https://github.com/pytorch/FBGEMM"
     },
@@ -59,14 +59,14 @@
     },
     "pytorch/executorch": {
       "repo": "pytorch/executorch",
-      "stars": 5198,
-      "pushedAt": "2026-11-28T09:07:59Z",
+      "stars": 5200,
+      "pushedAt": "2026-11-29T02:15:35Z",
       "archived": false,
       "htmlUrl": "https://github.com/pytorch/executorch"
     },
     "pytorch/serve": {
       "repo": "pytorch/serve",
-      "stars": 4342,
+      "stars": 4341,
       "pushedAt": "2025-08-06T19:17:08Z",
       "archived": true,
       "htmlUrl": "https://github.com/pytorch/serve"
@@ -74,28 +74,28 @@
     "pytorch/TensorRT": {
       "repo": "pytorch/TensorRT",
       "stars": 3023,
-      "pushedAt": "2026-11-27T13:13:18Z",
+      "pushedAt": "2026-11-28T23:37:29Z",
       "archived": false,
       "htmlUrl": "https://github.com/pytorch/TensorRT"
     },
     "pytorch/xla": {
       "repo": "pytorch/xla",
-      "stars": 2811,
+      "stars": 2810,
       "pushedAt": "2026-10-20T15:55:20Z",
       "archived": false,
       "htmlUrl": "https://github.com/pytorch/xla"
     },
     "pytorch/rl": {
       "repo": "pytorch/rl",
-      "stars": 3640,
-      "pushedAt": "2026-11-28T08:35:28Z",
+      "stars": 3641,
+      "pushedAt": "2026-11-29T09:21:35Z",
       "archived": false,
       "htmlUrl": "https://github.com/pytorch/rl"
     },
     "pytorch/tensordict": {
       "repo": "pytorch/tensordict",
-      "stars": 1046,
-      "pushedAt": "2026-11-28T06:53:35Z",
+      "stars": 1044,
+      "pushedAt": "2026-11-29T06:52:42Z",
       "archived": false,
       "htmlUrl": "https://github.com/pytorch/tensordict"
     },
